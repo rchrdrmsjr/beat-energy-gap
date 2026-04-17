@@ -8,9 +8,9 @@ export default function InputError({
     return message ? (
         <p
             {...props}
-            className={'text-sm text-red-600 dark:text-red-400 ' + className}
+            className={'text-sm font-bold text-red-600 mt-2 ' + className}
         >
-            {message}
+            ⚠️ {message}
         </p>
     ) : null;
 }

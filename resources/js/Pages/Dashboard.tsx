@@ -1,24 +1,32 @@
 import AuthenticatedLayout from '@/Layouts/AuthenticatedLayout';
+import WellnessCard from '@/Components/wellness/WellnessCard';
+import WellnessHeader from '@/Components/layout/WellnessHeader';
+import WellnessTabs from '@/Components/wellness/WellnessTabs';
+import FocusSection from '@/Components/wellness/FocusSection';
+import PomodoroSection from '@/Components/wellness/PomodoroSection';
+import BreakSection from '@/Components/wellness/BreakSection';
+import LunchSection from '@/Components/wellness/LunchSection';
 import { Head } from '@inertiajs/react';
 
 export default function Dashboard() {
     return (
-        <AuthenticatedLayout
-            header={
-                <h2 className="text-xl font-semibold leading-tight text-gray-800 dark:text-gray-200">
-                    Dashboard
-                </h2>
-            }
-        >
-            <Head title="Dashboard" />
+        <AuthenticatedLayout>
+            <Head title="Wellness Dashboard" />
 
-            <div className="py-12">
-                <div className="mx-auto max-w-7xl sm:px-6 lg:px-8">
-                    <div className="overflow-hidden bg-white shadow-sm sm:rounded-lg dark:bg-gray-800">
-                        <div className="p-6 text-gray-900 dark:text-gray-100">
-                            You're logged in!
-                        </div>
-                    </div>
+            <div className="min-h-screen bg-bg-primary py-6 sm:py-8">
+                <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+                    {/* Wellness Header */}
+                    <WellnessHeader />
+
+                    {/* Main Wellness Card with Tabs */}
+                    <WellnessCard>
+                        <WellnessTabs
+                            focusContent={<FocusSection />}
+                            pomodoroContent={<PomodoroSection />}
+                            breakContent={<BreakSection />}
+                            lunchContent={<LunchSection />}
+                        />
+                    </WellnessCard>
                 </div>
             </div>
         </AuthenticatedLayout>

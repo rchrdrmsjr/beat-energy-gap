@@ -13,11 +13,11 @@
   "iconLibrary": "lucide",
   "rtl": false,
   "aliases": {
-    "components": "@/components",
-    "utils": "@/lib/utils",
-    "ui": "@/components/ui",
-    "lib": "@/lib",
-    "hooks": "@/hooks"
+    "components": "resources/js/components/ui",
+    "utils": "resources/js/lib/utils",
+    "ui": "resources/js/components/ui",
+    "lib": "resources/js/lib",
+    "hooks": "resources/js/hooks"
   },
   "menuColor": "default",
   "menuAccent": "subtle",
